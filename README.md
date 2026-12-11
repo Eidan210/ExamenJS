@@ -35,6 +35,8 @@ Esta es la **versión más completa**: parte de la versión documentada ([`exame
 
 ![Examen en curso con temporizador](docs/realizar-examen.webp)
 
+<img src="docs/assets/flow.svg" alt="Login, crear, resolver, calificar e informe" width="100%"/>
+
 ## El problema
 
 Evaluar con formularios sueltos no permite controlar cuánto tiempo tiene el estudiante, quién accede ni cómo se califica. Un colegio (ACME School) necesita que los docentes armen sus exámenes, que los estudiantes los presenten con un tiempo límite y que la nota se calcule sola contra un porcentaje mínimo de aprobación.
@@ -51,6 +53,11 @@ Evaluar con formularios sueltos no permite controlar cuánto tiempo tiene el est
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Usuarios, creación, resolución con cuenta atrás y estadísticas" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
+
 - **Login y registro** en un Web Component. La primera vez se crea un administrador por defecto. Los nuevos registros entran como *Estudiante* y no se permiten correos repetidos.
 - **Portal de creación:** crear, editar y eliminar exámenes con código, título, tiempo, porcentaje de aprobación, descripción y preguntas dinámicas. Cada pregunta admite varias respuestas y exactamente una correcta, y se valida todo antes de guardar.
 - **Gestión de usuarios:** lista con los resultados de cada uno, cambio de correo y de rol (Estudiante, Profesor, Administrativo).
@@ -61,6 +68,8 @@ Evaluar con formularios sueltos no permite controlar cuánto tiempo tiene el est
   - al llegar a cero el examen se envía solo.
 - **Calificación automática:** porcentaje obtenido, aprobado o reprobado frente al mínimo, desglose pregunta por pregunta con la respuesta correcta y registro del resultado.
 - **Informe de estadísticas** por examen: estudiantes que lo presentaron, promedio de porcentajes, aprobados y porcentaje de aprobados. El cálculo vive en una función pura (`estadisticas.js`) que sirve igual en el navegador y en Node.
+
+</details>
 
 ## Evidencias
 
